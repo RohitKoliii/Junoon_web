@@ -55,12 +55,17 @@ function Counter({ value, suffix }) {
 
 export default function StatsCounterSection() {
   return (
-    // bg-gradient-to-r from-primary/30 to-blue-500/20 
-    // <section className="w-full py-20 my-10 bg-[url(images/bghero.jpg)] bg-cover">
+    // bg-[linear-gradient(to_right,rgba(0,0,0,0.2),rgba(0,0,0,0.255)),url('/images/bghero.jpg')]
+
     <section className="w-full py-25 my-10 bg-cover
-      bg-[linear-gradient(to_right,rgba(0,0,0,0.2),rgba(0,0,0,0.255)),url('/images/bghero.jpg')]
+      bg-primary
     ">
-      <div className="w-[90%] max-w-[1400px] mx-auto px-6">
+      <p className="bg-gray-50/10 border mx-auto backdrop-blur-sm w-fit mb-3 px-7 py-2 uppercase border-gray-50/10 rounded-4xl text-white text-sm">
+              Our Success
+            </p>
+        <h2 className="text-white text-4xl font-semibold text-center head1 w-[95%] m-auto">We have a proven track record of success.</h2>
+        <p className="text-gray-300 text-center w-[95%] m-auto">Consistently delivering successful outcomes you can trust.</p>
+      <div className="w-[90%] max-w-[1400px] mx-auto px-6 mt-10">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -71,7 +76,7 @@ export default function StatsCounterSection() {
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="bg-white/70 rounded-2xl shadow-lg px-5 py-8 text-center border border-gray-300"
+              className="bg-white/70 rounded-xl shadow-lg px-5 py-8 text-center border border-gray-100/10"
               >
               <Counter value={stat.value} suffix={stat.suffix} />
               <p className="mt-2 text-gray-600 font-medium flex items-center justify-center gap-1">

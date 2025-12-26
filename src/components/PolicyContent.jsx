@@ -3,41 +3,49 @@ import React from "react";
 const PolicyContent = () => {
   return (
     <div className="row">
-      <div className="col-lg-12 content">
-        <p>
-          We, at Junoon Capital Services Private Limited (“Early Wages” or “We”)
-          understand Privacy and its value. Therefore, it is all the more
-          important for us to make You (“You” or “Customer” or “User”), its
-          mobile applications, Early Wages (“Application" or "App”)
-          (collectively, the “Platform”) understand the reason behind collection
-          of your information and its usage and the manner in which we collect,
-          use, store and share information about you (“Privacy Policy”).
-        </p>
-        <p>This Privacy Policy has been prepared in compliance with:</p>
-        <ul>
-          <li>
-            Information Technology (Reasonable Security Practices and Procedures
-            and Sensitive Personal Data or Information) Rules, 2011;
-          </li>
-          <li>
-            Information Technology (Intermediary Guidelines and Digital Media
-            Ethics Code) Rules, 2021
-          </li>
-          <li>
-            Guidelines on Digital Lending issued by the Reserve Bank of India
-            (RBI), 2022;
-          </li>
-          <li>
-            Other applicable acts, regulations and rules which requires the
-            publishing of a privacy policy for handling of or dealing in
-            personal information including sensitive personal data or
-            information and all applicable laws, regulations, guidelines
-            provided by applicable regulatory authorities including but not
-            limited to the RBI.
-          </li>
-        </ul>
+      <div className="col-lg-12 content w-[80%] max-w-[1400px] m-auto my-10 text-secondary">
+        <p className="text-2xl font-semibold text-blue-900">Privacy Policy</p>
+        <p className="text-secondary text-sm mb-2">DATE OF LATEST VERSION: 30st Aug, 2023</p>
+        <div className="space-y-4 leading-relaxed text-sm md:text-base">
+          <p>
+            We, at Junoon Capital Services Private Limited (“Early Wages” or
+            “We”) understand Privacy and its value. Therefore, it is all the
+            more important for us to make You (“You” or “Customer” or “User”),
+            its mobile applications, Early Wages (“Application” or “App”)
+            (collectively, the “Platform”) understand the reason behind
+            collection of your information and its usage and the manner in which
+            we collect, use, store and share information about you (“Privacy
+            Policy”).
+          </p>
+
+          <p className="text-black">This Privacy Policy has been prepared in compliance with:</p>
+
+          <ul className="list-disc pl-6 space-y-2">
+            <li>
+              Information Technology (Reasonable Security Practices and
+              Procedures and Sensitive Personal Data or Information) Rules,
+              2011;
+            </li>
+            <li>
+              Information Technology (Intermediary Guidelines and Digital Media
+              Ethics Code) Rules, 2021;
+            </li>
+            <li>
+              Guidelines on Digital Lending issued by the Reserve Bank of India
+              (RBI), 2022;
+            </li>
+            <li>
+              Other applicable acts, regulations and rules which requires the
+              publishing of a privacy policy for handling of or dealing in
+              personal information including sensitive personal data or
+              information and all applicable laws, regulations, guidelines
+              provided by applicable regulatory authorities including but not
+              limited to the RBI.
+            </li>
+          </ul>
+        </div>
         <p>&nbsp;</p>
-        <h2>CONSENT</h2>
+        <h2 className="text-xl font-semibold text-blue-900">CONSENT</h2>
         <p>
           You hereby expressly consent to provide the information that may be
           required in relation to the Services (as defined below) being rendered
@@ -53,7 +61,7 @@ const PolicyContent = () => {
         </p>
         <p>&nbsp;</p>
         <p>
-          <b>
+          <b className="text-gray-600">
             In order to avail any Services being provided by Early Wages by
             itself or in partnership with the lenders or other third parties it
             is important that YOU READ, UNDERSTAND, ACKNOWLEDGE AND
@@ -69,26 +77,26 @@ const PolicyContent = () => {
           the Services, this Privacy Policy explains our policies and practices
           regarding the collection, use, and disclosure of Your information.
         </p>
-        <h3>COLLECTION OF INFORMATION</h3>
+        <h3 className="text-xl font-semibold text-blue-900 mt-5">COLLECTION OF INFORMATION</h3>
         <p>
           The collection of information under this Privacy Policy are conducted
           for the following categories of services:
         </p>
         <p>
-          <b>(i) Part A: Information for Digital Lending Services: </b>
+          <b className="text-black">(i) Part A: Information for Digital Lending Services: </b>
           Information collected by Platform for facilitation of Loans being
           disbursed by the financial lending partners whose details are
           available on the Website and the Application and who are registered
           with the Reserve Bank of India (“Lending Partners”).
         </p>
         <p>
-          <b>(ii) Part B: Information for Non-Lending Services: </b>Information
+          <b className="text-black">(ii) Part B: Information for Non-Lending Services: </b>Information
           collected by Platform while registering a User on the Platform or
           while providing Value Added Services (i.e. all services other than
           facilitation of loans).
         </p>
         <p>&nbsp;</p>
-        <h3>A. Information we collect about you</h3>
+        <h3 className="text-xl font-semibold text-black">A. Information we collect about you</h3>
         In order to facilitate the lending and non-lending services, Early Wages
         will be required to access, collect and share Personal Information with
         its lending partners that may be banks or NBFCs registered with the
@@ -105,13 +113,13 @@ const PolicyContent = () => {
         <p />
         <p>&nbsp;</p>
         <p>
-          <b>1. User Personal Information: </b>The data points we collect from
+          <b className="text-black">1. User Personal Information: </b>The data points we collect from
           You for both lending and non-lending services include, inter alia,
           your full name, email id, PAN, GST Network user id &amp; password,
           address, mobile number, postal code.
         </p>
         <p>
-          <b>2. Social Account Information: </b>Early Wages may provide you with
+          <b className="text-black">2. Social Account Information: </b>Early Wages may provide you with
           the option to register using social accounts (Google) to access the
           app and shall collect only such registered email id and user public
           profile information like name, email depending on the platform used by
@@ -123,7 +131,7 @@ const PolicyContent = () => {
           account passwords.
         </p>
         <p>
-          <b>3. SMS Information: </b>Early Wage doesn't collect or store
+          <b className="text-black">3. SMS Information: </b>Early Wage doesn't collect or store
           personal SMS from your Inbox. We collect, store and monitor only SMS
           sent by 6 - digit alphanumeric senders. How we use this information:
           We use this data to provide you with updates or confirmation of any
@@ -135,7 +143,7 @@ const PolicyContent = () => {
           or our value-added services.
         </p>
         <p>
-          <b>4. Device Information and Installed Apps data: </b>We additionally
+          <b className="text-black">4. Device Information and Installed Apps data: </b>We additionally
           collect certain device information provided herein for our lending and
           non-lending services. Information which the Application collects, and
           its usage, depends on how you manage your privacy controls on your
@@ -170,7 +178,7 @@ const PolicyContent = () => {
           Customer (KYC) purpose with your explicit consent.
         </p>
         <p>
-          <b>5. Location, Camera, Microphone Access: </b>We will collect your
+          <b className="text-black">5. Location, Camera, Microphone Access: </b>We will collect your
           device location and request camera and microphone access for
           facilitating lending services as well as providing any non-lending
           services only in accordance with applicable laws. How we use this
@@ -186,7 +194,7 @@ const PolicyContent = () => {
           for regulatory purpose.
         </p>
         <p>&nbsp;</p>
-        <h4>B. Information about you we collect from third parties</h4>
+        <h4 className="text-xl font-semibold text-black">B. Information about you we collect from third parties</h4>
         <p>
           For making the Services available to you, we may collect credit
           information by obtaining specific authorisations from you (if required
@@ -218,14 +226,15 @@ const PolicyContent = () => {
           Partners and is directly transferred to the Lending Partners upon
           collection.
         </p>
-        <h4>C. Information you give us about you</h4>
+        <p>&nbsp;</p>
+        <h4 className="text-xl font-semibold text-black">C. Information you give us about you</h4>
         <p>
           In due course of using our Services, you are required to submit data
           to enable our Services. We use this data to create your profile and
           provide you with the best available services. Mentioned below is some
           of the data we collect from you:
         </p>
-        <ul>
+        <ul className="list-disc leading-7.5">
           <li>
             Data provided by you by filling in forms in the Application or on
             the Website.
@@ -282,7 +291,7 @@ const PolicyContent = () => {
           </li>
         </ul>
         <p>&nbsp;</p>
-        <h4>D. Storage of Personal Information</h4>
+        <h4 className="text-xl font-semibold text-black">D. Storage of Personal Information</h4>
         <p>
           For the provision of lending Services, we shall only store basic
           personal information such as name, address, contact information which
@@ -297,7 +306,7 @@ const PolicyContent = () => {
           onboarding.
         </p>
         <p>&nbsp;</p>
-        <h4>E. Collection of Certain Non-Personal Information</h4>
+        <h4 className="text-xl font-semibold text-black">E. Collection of Certain Non-Personal Information</h4>
         <p>
           We automatically track certain information about you based upon your
           behaviour on our Platform. We use this information to do internal
@@ -307,7 +316,7 @@ const PolicyContent = () => {
           basis.
         </p>
         <p>
-          <b>Cookies: </b>Cookies are small data files that a Website stores on
+          <b className="text-black">Cookies: </b>Cookies are small data files that a Website stores on
           Your computer. We will use cookies on our Website similar to other
           lending websites / apps and online marketplace websites / apps. Use of
           this information helps Us identify You in order to make our Website
@@ -325,7 +334,7 @@ const PolicyContent = () => {
           the Website, we collect such information into a file specific to you.
         </p>
         <p>&nbsp;</p>
-        <h5>PURPOSE OF COLLECTION</h5>
+        <h5 className="text-xl font-semibold text-blue-900">PURPOSE OF COLLECTION</h5>
         <p>
           We shall use the information collected from you for facilitating the
           lending and non-lending Services for the following purposes as
@@ -335,7 +344,7 @@ const PolicyContent = () => {
         <p>
           The intended purpose of collecting information provided by you is to:
         </p>
-        <ul className="loweralpha">
+        <ul className="list-[upper-alpha] pl-6 space-y-3 leading-relaxed text-sm md:text-base">
           <li>Establish identity and verify the same;</li>
           <li>
             To facilitate your KYC as per instructions from our Lending
@@ -396,7 +405,8 @@ const PolicyContent = () => {
             and enforce our agreements.
           </li>
         </ul>
-        <h4>DISCLOSURE TO THIRD PARTIES</h4>
+        <p>&nbsp;</p>
+        <h4 className="text-xl font-semibold text-blue-900">DISCLOSURE TO THIRD PARTIES</h4>
         <p>
           We will share Your information only with our third parties including
           our regulated financial partners, vendors etc for facilitation of
@@ -405,7 +415,7 @@ const PolicyContent = () => {
         <p>
           We will share the information only in such manner as described below:
         </p>
-        <ul className="loweralpha">
+        <ul className="list-[upper-alpha] pl-6 space-y-3 my-5 leading-relaxed text-sm md:text-base">
           <li>
             We disclose and share Your information with the financial service
             providers, banks or NBFCs and our Lending Partners for facilitation
@@ -457,6 +467,7 @@ const PolicyContent = () => {
             never be disclosed.
           </li>
         </ul>
+
         <p>
           We may share your personal information with the governmental
           authorities, quasi-governmental authorities, judicial authorities and
@@ -468,7 +479,7 @@ const PolicyContent = () => {
         </p>
         <p>&nbsp;</p>
         <p>Any disclosure to third parties is subject to the following:</p>
-        <ul className="loweralpha">
+        <ul className="list-[upper-alpha] pl-6 space-y-3 leading-relaxed text-sm md:text-base">
           <li>
             If we are under a duty to disclose or share your personal data in
             order to comply with any legal or regulatory obligation or request,
@@ -498,7 +509,7 @@ const PolicyContent = () => {
           </li>
         </ul>
         <p>&nbsp;</p>
-        <h5>DATA RETENTION AND DELETION</h5>
+        <h5 className="text-xl font-semibold text-blue-900">DATA RETENTION AND DELETION</h5>
         <p>
           We at Early Eages promise to protect your personal data from
           unauthorized access, misuse, and disclosure using the right security
@@ -517,8 +528,8 @@ const PolicyContent = () => {
           able to use our services after deletion.
         </p>
         <p>&nbsp;</p>
-        <h5>LINK TO THIRD-PARTY SDK AND OTHER SITES</h5>
-        <ul>
+        <h5 className="text-xl font-semibold text-blue-900">LINK TO THIRD-PARTY SDK AND OTHER SITES</h5>
+        <ul className=" list-disc pl-6 space-y-3 leading-relaxed text-sm md:text-base">
           <li>
             The App has a link to registered third party SDKs, Application
             Programming Interface (API) integrations, redirections which
@@ -561,7 +572,7 @@ const PolicyContent = () => {
           </li>
         </ul>
         <p>&nbsp;</p>
-        <h5>CHANGES IN THIS PRIVACY POLICY</h5>
+        <h5 className="text-xl font-semibold text-blue-900">CHANGES IN THIS PRIVACY POLICY</h5>
         <p>
           We reserve the right to change, modify, add, or remove portions of
           this Privacy Policy at any time for any reason. In case, any changes
@@ -573,7 +584,7 @@ const PolicyContent = () => {
           the amended Privacy Policy.
         </p>
         <p>&nbsp;</p>
-        <h5>SECURITY PRECAUTIONS</h5>
+        <h5 className="text-xl font-semibold text-blue-900">SECURITY PRECAUTIONS</h5>
         <p>
           The Platform intends to protect your information and to maintain its
           accuracy as confirmed by you. We implement reasonable physical,
@@ -603,7 +614,7 @@ const PolicyContent = () => {
           We aim to protect from unauthorized access, alteration, disclosure or
           destruction of information we hold, including:
         </p>
-        <ul className="loweralpha">
+        <ul className="list-[upper-alpha] pl-6 space-y-3 leading-relaxed text-sm md:text-base">
           <li>We use encryption to keep your data private while in transit;</li>
           <li>
             We offer security feature like an OTP verification to help you
@@ -638,7 +649,7 @@ const PolicyContent = () => {
             thereunder.
           </li>
         </ul>
-        <p>
+        <p className="mt-3">
           When we receive formal written complaints, we respond by contacting
           the person who made the complaint. We work with the appropriate
           regulatory authorities, including local data protection authorities,
@@ -646,9 +657,9 @@ const PolicyContent = () => {
           cannot resolve with you directly.
         </p>
         <p>&nbsp;</p>
-        <h5>YOUR RIGHTS</h5>
+        <h5 className="text-xl font-semibold text-blue-900">YOUR RIGHTS</h5>
         <p>
-          <b>Modifying or rectifying your information: </b>In the event that any
+          <b className="text-gray-600">Modifying or rectifying your information: </b>In the event that any
           Personal Information provided by You is inaccurate, incomplete or
           outdated then You shall have the right to provide Us with the
           accurate, complete and up to date data and have Us rectify such data
@@ -660,10 +671,10 @@ const PolicyContent = () => {
           verification by the Company.
         </p>
         <p>
-          <b>Your Privacy Controls:</b> You have certain choices regarding the
+          <b className="text-gray-600">Your Privacy Controls:</b> You have certain choices regarding the
           information we collect and how it is used:
         </p>
-        <ul className="loweralpha">
+        <ul className="list-[upper-alpha] pl-6 space-y-3 leading-relaxed text-sm md:text-base">
           <li>
             a. Your device may have controls that determine what information we
             collect. For example, you can modify permissions on your Android/iOS
@@ -679,7 +690,7 @@ const PolicyContent = () => {
         </ul>
         <p>&nbsp;</p>
         <p>
-          <b>Withdrawal/Denial of consent: </b>You acknowledge that the Platform
+          <b className="text-gray-600">Withdrawal/Denial of consent: </b>You acknowledge that the Platform
           has duly collected the information with your consent and you have the
           option to not provide such information, or deny consent for use of
           specific information or revoke the consent already given. However, any
@@ -690,7 +701,7 @@ const PolicyContent = () => {
           information collected by us.
         </p>
         <p>
-          <b>a. Deny Consent: </b>You shall have the right to deny consent for
+          <b className="text-gray-600">a. Deny Consent: </b>You shall have the right to deny consent for
           use of specific data, restrict disclosure to third parties, data
           retention, revoke consent already granted to collect personal data and
           if required, make the App delete/ forget the data. However, any such
@@ -702,7 +713,7 @@ const PolicyContent = () => {
           facilitation of the Services if any such controls are exercised.
         </p>
         <p>
-          <b>b. Withdraw Consent: </b>You may withdraw Your consent to contact
+          <b className="text-gray-600">b. Withdraw Consent: </b>You may withdraw Your consent to contact
           You, for the continued collection, use or disclosure of Your
           information, at any time, or request for deletion of your Login
           account by raising a request by calling on our customer support number
@@ -722,7 +733,7 @@ const PolicyContent = () => {
         </p>
         <p>&nbsp;</p>
         <p>
-          <b>Report an issue:</b> You have a right to report a security incident
+          <b className="text-gray-600">Report an issue:</b> You have a right to report a security incident
           to <a href="email:info@junooncapital.com">info@junooncapital.com</a>.
           You are entitled shall be entitled to prevent unauthorised such usage
           of your information by our personnel/agents by informing us, within 10
@@ -745,12 +756,12 @@ const PolicyContent = () => {
           Services including loan, insurance policy or digital gold products.
         </p>
         <p>&nbsp;</p>
-        <h5>GRIEVANCE REDRESSAL</h5>
+        <h5 className="text-xl font-semibold text-blue-900">GRIEVANCE REDRESSAL</h5>
         <p>
           You may make a request for deleting any information from the Platform
           at any stage upon making a request to Us in the following manner:
         </p>
-        <h5>Grievance Officer</h5>
+        <h5 className="text-xl font-semibold text-blue-900">Grievance Officer</h5>
         <p>
           In accordance with Information Technology Act 2000 and rules made
           there under, the name and contact details of the Grievance Officer are
@@ -764,9 +775,9 @@ const PolicyContent = () => {
           <br />
           Junoon Capital Services Pvt. Ltd.
           <br />
-          Unit No.683, Business Park, Vegas Mall,
+          Property No. 6, POCKET 3,
           <br />
-          Plot No. 06, Sector-14, Dwarka,
+          BLOCK B, SECTOR 17,
           <br />
           New Delhi, Delhi - 110078
           <br />

@@ -1,7 +1,7 @@
 import { FiFacebook } from "react-icons/fi";
 import { FaInstagram } from "react-icons/fa";
 import { AiOutlineLinkedin } from "react-icons/ai";
-import { FiTwitter } from "react-icons/fi";
+import { FaXTwitter } from "react-icons/fa6";
 
 import {Link} from "react-router-dom";
 
@@ -25,7 +25,7 @@ export default function Footer() {
                 Junoon Capital Service
               </p>
             <p className="text-muted-foreground text-center text-sm leading-relaxed">
-              Celebrating Nature & Culture Together
+              Best Innovation Financial Inclusion
             </p>
           </div>
 
@@ -35,7 +35,7 @@ export default function Footer() {
             <ul className="space-y-0.5">
               <li>
                 <Link
-                  to="/about-us"
+                  to="/about"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
                   data-testid="link-footer-about"
                 >
@@ -44,7 +44,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  to="/partners"
+                  to="/our-investors-lenders"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
                   data-testid="link-footer-events"
                 >
@@ -104,7 +104,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  to="/"
+                  to="/terms-condition"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
                 >
                   Terms & Conditions 
@@ -112,7 +112,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  to="/"
+                  to="/account-aggregator-term"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
                 >
                   Account Aggregator Term
@@ -120,7 +120,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  to="/"
+                  to="/account-aggregator-policy"
                   className="text-muted-foreground hover:text-primary transition-colors text-sm"
                 >
                   Account Aggregator Policy
@@ -135,7 +135,7 @@ export default function Footer() {
             <div className="flex gap-3">
               {[
                 { icon: FiFacebook, label: "Facebook", id: "facebook", url: "https://www.facebook.com/people/Junoon-Capital/100089056193621/" },
-                { icon: FiTwitter, label: "Twitter", id: "twitter" , url : "https://x.com/Junoon_Capital"},
+                { icon: FaXTwitter, label: "Twitter", id: "twitter" , url : "https://x.com/Junoon_Capital"},
                 { icon: FaInstagram, label: "Instagram", id: "instagram", url : "https://www.instagram.com/junooncapital/" },
                 { icon: AiOutlineLinkedin, label: "LinkedIn", id: "linkedin", url : "https://www.linkedin.com/in/junoon-capital-services-pvt-ltd-55b4a4261/" },
               ].map(({ icon: Icon, label, id , url}) => (

@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import Navbar from "../components/Navbar";
 import PageHead from "../components/PageHead";
 import Footer from "../components/Footer";
+import { Helmet } from "react-helmet-async";
 
 const complaints = [
   {
@@ -85,6 +86,19 @@ const GrievanceRedressal = () => {
 
   return (
     <>
+      <Helmet>
+        <title>Grievance Redressal | Junoon Capital Services Pvt. Ltd.</title>
+        <meta
+          name="description"
+          content="Junoon Capital Services Private Limited is associated with some notable institutional investors and lenders. They assist in the smooth functioning of the organization by offering the best suitable products for the clients. Our investors and lenders bring the underserved people to the formal banking channel by decreasing their dependency on unorganized lenders."
+        />
+        <meta
+          name="keywords"
+          content="loan, fianace, junoon capital, Accredit Tech, CIBIL Authorized Partner, CRIF High Mark, Equifax, Experian"
+        />
+        <link rel="canonical" href="https://www.junooncapital.com/" />
+      </Helmet>
+
       <Navbar />
       <PageHead
         title="Customer Support & Grievance Redressal"
@@ -99,7 +113,7 @@ const GrievanceRedressal = () => {
         >
           {/* <p className="text-4xl font-semibold mb-3">GRIEVANCE REDRESSAL</p> */}
           <div>
-            <p className="main-point">1. OBJECTIVE</p>
+            <h2 className="main-point">1. OBJECTIVE</h2>
             <p className="text-secondary">
               As a service organization, it is our primary responsibility to
               focus on customer service and satisfaction. This document details
@@ -130,7 +144,7 @@ const GrievanceRedressal = () => {
               period.
             </p>
 
-            <p className="sub-point mt-5">Complaint:</p>
+            <p className="sub-point mt-5 head2 text-gray-600">Complaint:</p>
             <p className="text-secondary">
               Complaint is an expression of dissatisfaction or resentment either
               in the form of a representation or allegation made in writing or
@@ -160,7 +174,7 @@ const GrievanceRedressal = () => {
               be solved by Customer care
             </p>
 
-            <p className="sub-point mt-5">Customers:</p>
+            <p className="sub-point mt-5 head2 text-gray-600">Customers:</p>
             <p className="text-secondary">
               Customer means the person who has obtained the loan or finance
               facility from Junoon Capital Services Private Limited.
@@ -168,8 +182,8 @@ const GrievanceRedressal = () => {
           </div>
 
           <div>
-            <p className="main-point">2. PROCEDURE FOR RAISING A COMPLAINT</p>
-            <p className="sub-point">
+            <p className="main-point head2">2. PROCEDURE FOR RAISING A COMPLAINT</p>
+            <p className="sub-point head2">
               2.1 Complaints may be sent in either of the below mentioned forms:
             </p>
             <ul className="list-point">
@@ -182,7 +196,7 @@ const GrievanceRedressal = () => {
               through official channels mentioned on our website or on our loan
               application “Early Wages” and “InstaPaise”.
             </p>
-            <p className="sub-point mt-5">
+            <p className="sub-point mt-5 head2">
               2.2 Complaint raising by the Customer
             </p>
             <p className="text-secondary">
@@ -201,10 +215,10 @@ const GrievanceRedressal = () => {
           </div>
 
           <div>
-            <p className="main-point">
+            <p className="main-point head2">
               3. PROCEDURE FOR ADDRESSING THE COMPLAINT
             </p>
-            <p className="sub-point">3.1 Complaints treatment</p>
+            <p className="sub-point head2">3.1 Complaints treatment</p>
             <p className="text-secondary">
               First call resolution: All the complaints which can be resolved
               immediately when raised, the response should be provided on the
@@ -250,7 +264,7 @@ const GrievanceRedressal = () => {
               complaint, preferably in the form the complaint was received.
             </p>
 
-            <p className="sub-point mt-5">3.2 Complaint archiving</p>
+            <p className="sub-point mt-5 head2">3.2 Complaint archiving</p>
             <p className="text-secondary">
               After the resolution is provided to the Customer the concerned
               department updates the status of these complaints as closed in our
@@ -258,7 +272,7 @@ const GrievanceRedressal = () => {
               can be re-examined at any point of time as and when required.
             </p>
 
-            <p className="sub-point mt-5">
+            <p className="sub-point mt-5 head2">
               3.3 TAT for Responding to Complaints
             </p>
             <p className="text-secondary">
@@ -327,8 +341,8 @@ const GrievanceRedressal = () => {
           </div>
 
           <div>
-            <p className="main-point">4. ESCALATION PROCESS</p>
-            <p className="sub-point">
+            <p className="main-point head2">4. ESCALATION PROCESS</p>
+            <p className="sub-point head2">
               4.1 Escalation Level 1: Grievance Redressal Officer
             </p>
             <p className="text-secondary">
@@ -342,22 +356,22 @@ const GrievanceRedressal = () => {
               In writing (through hard copy/ letter) to:
             </p>
 
-            <p className="sub-point mt-5 mt-5">
+            <p className="sub-point mt-5 head2 text-gray-600">
               Customer Care, Grievance Redressal Office
             </p>
 
             <p className="text-secondary">
-              Address : Unit No.683, Business Park, Vegas Mall, Plot No. 06,
+              Address : Property No. 6, POCKET 3, BLOCK B,
             </p>
             <p className="text-secondary">
-              Sector-14, Dwarka, New Delhi, Delhi - 110078
+              Sector-17, Dwarka, New Delhi, Delhi - 110078
             </p>
             <p className="text-secondary">
               E-mail: grievance@junooncapital.com
             </p>
             <p className="text-secondary">Contact Number: 9311343335</p>
 
-            <p className="sub-point mt-5 mt-5">Resolution turnaround time</p>
+            <p className="sub-point mt-5 head2 text-gray-600">Resolution turnaround time</p>
             <p className="text-secondary">
               Grievance redressal officer’s office will respond within 3 working
               days of receiving the complaint and provide resolution within 30
@@ -373,20 +387,20 @@ const GrievanceRedressal = () => {
               with the resolution provided by the concerned department.
             </p>
 
-            <p className="text-secondary">Escalation Level 2: Nodal Officer</p>
+            <p className="text-secondary head2 text-gray-600 sub-point">Escalation Level 2: Nodal Officer</p>
             <p className="text-secondary">
               Junoon Capital Services Private Limited has appointed Mr. Sachin
               Srivastava as the Nodal Officer.
             </p>
 
-            <p className="text-secondary mt-5">
-              <span className="sub-point mt-5">
+            <p className="text-secondary mt-5 head2">
+              <span className="sub-point mt-5 text-gray-600">
                 Legal & Compliance Department
               </span>{" "}
-              Address: Unit No.683, Business Park, Vegas Mall, Plot No. 06,
+              Address: Property No. 6, POCKET 3, BLOCK B,
             </p>
             <p className="text-secondary">
-              Sector-14, Dwarka, New Delhi, Delhi - 110078
+              Sector-17, Dwarka, New Delhi, Delhi - 110078
             </p>
             <p className="text-secondary">
               E-mail: nodal.gro@junooncapital.com

@@ -1,28 +1,49 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Navbar from "../components/Navbar";
 import PageHead from "../components/PageHead";
 import Footer from "../components/Footer";
 import { IoCheckmarkDone } from "react-icons/io5";
+import { Helmet } from "react-helmet-async";
 
 const Unsecured_Bs_Loan = () => {
+  useEffect(() => {
+    if (window.scrollY > 100) {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    }
+  }, []);
+
   return (
     <>
+      <Helmet>
+        <title>Secured Business Loan | Junoon Capital Services Pvt. Ltd.</title>
+        <meta
+          name="description"
+          content="Upgrade your business and take it to new-fangled heights with a capital infusion from Junoon Capital Services Pvt. Ltd. fast Secured Business Loans. We offer offline as well as online Business Loan in India for the Micro enterprise sector and have designed our offering to match your unique needs. Junoon Capital Services Pvt. Ltd. offers business owners and entrepreneurs easy Business Loans in India, and quick, small Business Loan to ensure funding is never an obstacle when striving towards success."
+        />
+        <meta
+          name="keywords"
+          content="loan, fianace, junoon capital, Accredit Tech, CIBIL Authorized Partner, CRIF High Mark, Equifax, Experian"
+        />
+        <link rel="canonical" href="https://www.junooncapital.com/" />
+      </Helmet>
       <Navbar />
       <PageHead
         badge="Our ProductS"
-        title="UnSecured Bussiness Loan"
+        title="Secured Bussiness Loan"
         desc="Upgrade your business and take it to new-fangled heights with a capital infusion from Junoon Capital Services Pvt."
       />
 
       <section id="about" className="py-12">
-        <div className="max-w-[1400px] w-[90%] mx-auto px-4">
+        <div className="max-w-[1400px] w-[80%] max-lg:w-[98%] mx-auto px-4">
           {/* Heading */}
-          <h1 className="text-3xl font-bold mb-8 text-primary">
-            Secured Bussiness Loan
-          </h1>
-
-          <div className="grid grid-cols-2 gap-10 my-10 max-lg:grid-cols-1">
+          <div className="grid grid-cols-2 gap-10 my-10 max-lg:grid-cols-1 items-center">
             <div>
+              <h1 className="text-3xl font-bold mb-4 text-primary head1">
+                Secured Bussiness Loan
+              </h1>
               <p className="text-secondary mb-3">
                 Upgrade your business and take it to new-fangled heights with a
                 capital infusion from Junoon Capital Services Pvt. Ltd. fast
@@ -40,10 +61,10 @@ const Unsecured_Bs_Loan = () => {
                 online both models to help needy businessman.
               </p>
             </div>
-            <div className="w-full h-[250px]">
+            <div className="w-full h-[300px]">
               <img
-                className="w-full h-full object-cover rounded"
-                src="/images/b2.jpg"
+                className="w-full h-full object-cover rounded shadow-2xl"
+                src="/images/loan5.webp"
                 alt=""
               />
             </div>
@@ -59,7 +80,7 @@ const Unsecured_Bs_Loan = () => {
             amount), a small Business Loan from Junoon Capital Services Pvt.
             Ltd. we have it for you.
           </p>
-          <p className="text-secondary">
+          <p className="text-secondary mt-5">
             We have optimized every step of the way to promise a hassle-free and
             time-efficient experience. You can get in touch with our local
             branches as well as online, in just a few days, get Business Loan
@@ -68,16 +89,16 @@ const Unsecured_Bs_Loan = () => {
           </p>
 
           <div className="grid grid-cols-2 gap-10 my-10 max-lg:grid-cols-1">
-            <div className="w-full h-[250px]">
+            <div className="w-full h-[300px]">
               <img
-                className="w-full h-full object-cover rounded"
-                src="/images/b2.jpg"
+                className="w-full h-full object-cover rounded shadow-2xl"
+                src="/images/loan6.webp"
                 alt=""
               />
             </div>
 
             <div>
-              <p className="font-semibold text-xl">
+              <p className="font-semibold text-xl head1">
                 Various Business Loan Needs
               </p>
               <p className="text-secondary mb-3">
@@ -130,7 +151,7 @@ const Unsecured_Bs_Loan = () => {
               </ul>
             </div>
           </div>
-          <p className="text-xl text-gray-700 mb-3">
+          <p className="text-xl text-gray-700 mb-3 head1 font-semibold">
             Exclusion – Loan segment excluding Construction/Brokerages /
             Band-Bazar /sessional Alcohol /drug-based business.
           </p>
@@ -139,23 +160,33 @@ const Unsecured_Bs_Loan = () => {
           </p>
 
           <ul className="text-secondary my-2 leading-relaxed">
-            <li>
-              Running a business successfully is a capital-intensive task. All
-              enterprises incur a variety of expenses that must be made on time
-              to ensure business operations. Having easy access to capital can
-              make all the difference, especially when capitalizing on market
-              opportunities.
+            <li className="flex items-start gap-3 mb-2">
+              <IoCheckmarkDone className="text-xl text-primary shrink-0" />
+              <p className="leading-snug text-secondary">
+                Running a business successfully is a capital-intensive task. All
+                enterprises incur a variety of expenses that must be made on
+                time to ensure business operations. Having easy access to
+                capital can make all the difference, especially when
+                capitalizing on market opportunities.
+              </p>
             </li>
-            <li>
-              At Junoon Capital Services Pvt. Ltd., we understand these needs
-              and offer the Secured Business Loan as a viable solution for all
-              entrepreneurs looking to stay competitive. Borrowers enjoy a
-              countless of cost-effective advantages of taking a Business Loan.
+
+            <li className="flex items-start gap-3">
+              <IoCheckmarkDone className="text-xl text-primary shrink-0" />
+              <p className="leading-snug text-secondary">
+                At Junoon Capital Services Pvt. Ltd., we understand these needs
+                and offer the Secured Business Loan as a viable solution for all
+                entrepreneurs looking to stay competitive. Borrowers enjoy a
+                countless of cost-effective advantages of taking a Business
+                Loan.
+              </p>
             </li>
           </ul>
 
           <div className="my-5">
-            <p className="text-xl font-semibold">Loan disbursal amounts</p>
+            <p className="text-xl font-semibold head1">
+              Loan disbursal amounts
+            </p>
             <p className="text-secondary">
               Business expenditures and working capital require sufficient
               finance. With our Business Loan, you can access capital up to ₹5
@@ -164,7 +195,9 @@ const Unsecured_Bs_Loan = () => {
             </p>
           </div>
           <div className="my-5">
-            <p className="text-xl font-semibold">Faster and smooth disbursal</p>
+            <p className="text-xl font-semibold head1">
+              Faster and smooth disbursal
+            </p>
             <p className="text-secondary">
               Faster and smooth disbursal is another Business Loan benefit. The
               Junoon Capital Services Pvt. Ltd. Business Loan is designed to
@@ -176,7 +209,9 @@ const Unsecured_Bs_Loan = () => {
           </div>
 
           <div className="my-5">
-            <p className="text-xl font-semibold">Competitive interest rates</p>
+            <p className="text-xl font-semibold head1">
+              Competitive interest rates
+            </p>
             <p className="text-secondary">
               When you opt for the Junoon Capital Services Pvt. Ltd. Business
               Loan, you enjoy a competitive interest rate. Among the many
@@ -186,7 +221,7 @@ const Unsecured_Bs_Loan = () => {
           </div>
 
           <div className="my-5">
-            <p className="text-xl font-semibold">
+            <p className="text-xl font-semibold head1">
               Simplified documentation process
             </p>
             <p className="text-secondary">
@@ -201,7 +236,7 @@ const Unsecured_Bs_Loan = () => {
           </div>
 
           <div className="my-5">
-            <p className="text-xl font-semibold">Extended loan tenure</p>
+            <p className="text-xl font-semibold head1">Extended loan tenure</p>
             <p className="text-secondary">
               Loan EMIs should never strain working capital reserves or cause
               you to dip into profits. With our Business Loan, you don’t have to
@@ -211,7 +246,7 @@ const Unsecured_Bs_Loan = () => {
             </p>
           </div>
           <div className="my-5">
-            <p className="text-xl font-semibold">Quick approvals</p>
+            <p className="text-xl font-semibold head1">Quick approvals</p>
             <p className="text-secondary">
               Delays, especially because of a lack of funding, can affect
               profits or cause losses in business. To ensure you never face this
@@ -221,7 +256,7 @@ const Unsecured_Bs_Loan = () => {
             </p>
           </div>
           <div className="my-5">
-            <p className="text-xl font-semibold">
+            <p className="text-xl font-semibold head1">
               Convenience of online process
             </p>
             <p className="text-secondary">
@@ -233,7 +268,7 @@ const Unsecured_Bs_Loan = () => {
             </p>
           </div>
           <div className="my-5">
-            <p className="text-xl font-semibold">
+            <p className="text-xl font-semibold head1">
               Smart Ways to Use A Junoon Capital Services Pvt. Ltd. Business
               Loan
             </p>
@@ -315,7 +350,7 @@ const Unsecured_Bs_Loan = () => {
             </li>
           </ul>
 
-          <p className="text-2xl mt-10 mb-3">
+          <p className="text-2xl mt-10 mb-3 head1 font-semibold">
             How To Apply for A Junoon Capital Services Pvt. Ltd. Business Loan
           </p>
           <ul className="space-y-3">

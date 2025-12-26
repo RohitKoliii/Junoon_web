@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { RiMenu3Fill } from "react-icons/ri";
 import { IoMdClose } from "react-icons/io";
 import { IoIosMail } from "react-icons/io";
@@ -8,12 +8,14 @@ import { IoIosCall } from "react-icons/io";
 import { FiFacebook } from "react-icons/fi";
 import { FaInstagram } from "react-icons/fa";
 import { AiOutlineLinkedin } from "react-icons/ai";
-import { FiTwitter } from "react-icons/fi";
+import { FaXTwitter } from "react-icons/fa6";
+
 import { MdKeyboardArrowDown } from "react-icons/md";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
   const [hide, setHide] = useState(false);
+  const [openProducts, setOpenProducts] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -32,104 +34,137 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className="max-lg:bg-white bg-white/80 backdrop-blur-sm shadow fixed top-0 w-full z-50">
+      <nav className="max-lg:bg-white bg-white backdrop-blur-sm shadow fixed top-0 w-full z-50">
         <div
-          className={`bg-white/90 border-b-1 border-gray-300 font-light text-sm p-2 max-sm:hidden ${
+          className={`bg-white/90 border-b-1 border-gray-200 font-light text-sm p-2 max-sm:hidden ${
             hide ? "hidden" : ""
           }`}
         >
           <div className="w-[90%] mx-auto flex justify-between">
             <div className="flex gap-2">
-              <Link
+              <NavLink
                 className="flex items-center gap-0.5 border-r-1 border-r-gray-300 pr-2"
                 to="mailto:info@junooncapital.com"
               >
                 <IoIosMail />
                 info@junooncapital.com
-              </Link>
-              <Link
+              </NavLink>
+              <NavLink
                 className="flex items-center gap-0.5"
                 to="tel:+91-9311343335"
               >
                 <IoIosCall />
                 +91-9311343335
-              </Link>
+              </NavLink>
             </div>
 
             <div className="flex items-center">
-              <Link
+              <NavLink
                 target="_blank"
                 className="flex items-center gap-0.5 border-r-1 border-r-gray-300 px-2"
                 to="https://www.facebook.com/people/Junoon-Capital/100089056193621/"
               >
                 <FiFacebook className="text-[16px] text-gray-700" />
-              </Link>
-              <Link
+              </NavLink>
+              <NavLink
                 target="_blank"
                 className="flex items-center gap-0.5 border-r-1 border-r-gray-300 px-2"
                 to="https://www.instagram.com/junooncapital/"
               >
                 <FaInstagram className="text-[16px] text-gray-700" />
-              </Link>
-              <Link
+              </NavLink>
+              <NavLink
                 target="_blank"
                 className="flex items-center gap-0.5 border-r-1 border-r-gray-300 px-2"
                 to="https://www.linkedin.com/in/junoon-capital-services-pvt-ltd-55b4a4261/"
               >
                 <AiOutlineLinkedin className="text-[16px] text-gray-700" />
-              </Link>
-              <Link
+              </NavLink>
+              <NavLink
                 target="_blank"
                 className="flex items-center gap-0.5 border-r-gray-300 px-2"
                 to="https://x.com/Junoon_Capital"
               >
-                <FiTwitter className="text-[16px] text-gray-700" />
-              </Link>
+                <FaXTwitter className="text-[16px] text-gray-700" />
+              </NavLink>
             </div>
           </div>
         </div>
         <div className="max-w-[1400px] mx-auto flex justify-between items-center px-8 py-2">
-          <div className="w-[80px]">
+          <NavLink to="/" className="w-[80px]">
             <img className="w-full" src="/images/logo.jpeg" alt="Logo" />
-          </div>
+          </NavLink>
 
           {/* Desktop Menu */}
           <ul className="hidden lg:flex items-center gap-5 [&>*]:hover:text-primary [&>*]:transition [&>*]:duration-300 text-md">
             <li>
-              <Link to="/">Home</Link>
+              <NavLink
+              className={({ isActive }) =>`${isActive ? "text-primary" : ""}`}
+              to="/">Home</NavLink>
             </li>
             <li>
-              <Link to="/about-us">About Us</Link>
+              <NavLink
+              className={({ isActive }) =>`${isActive ? "text-primary" : ""}`}
+              to="/about">About Us</NavLink>
             </li>
             <li>
-              <Link to="/partners">Partners</Link>
+              <NavLink
+              className={({ isActive }) =>`${isActive ? "text-primary" : ""}`}
+              to="/our-investors-lenders">Partners</NavLink>
             </li>
             <li>
-              <Link to="/grievance-redressal">Grievance Redressal</Link>
+              <NavLink
+              className={({ isActive }) =>`${isActive ? "text-primary" : ""}`}
+              to="/grievance-redressal">Grievance Redressal</NavLink>
             </li>
             {/* <li>
-              <Link to="/products">Products</Link>
+              <NavLink to="/products">Products</NavLink>
             </li> */}
             <li className="relative group">
-              <Link to="/products" className="cursor-pointer flex items-center">
+              <NavLink to="/products"
+              className={({ isActive }) =>`${isActive ? "text-primary cursor-pointer flex items-center" : "cursor-pointer flex items-center"}`}>
                 Products <MdKeyboardArrowDown className="text-lg" />
-              </Link>
+              </NavLink>
 
               {/* Dropdown */}
               <ul className="absolute right-0 mt-2 w-60 bg-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                 <li className="px-4 py-2 hover:bg-pink-50">
-                  <Link className="block" to="/products/salary_advance_loan">Salary Advance Loan</Link>
+                  <NavLink 
+                  className={({ isActive }) =>`${isActive ? "text-blue-500 block" : "block"}`}
+                  to="/salary_advance_loan">
+                    Salary Advance Loan
+                  </NavLink>
                 </li>
                 <li className="px-4 py-2 hover:bg-pink-50">
-                  <Link className="block" to="/products/unsecured_business_loan">Unsecured Business Loan</Link>
+                  <NavLink
+                    
+                    className={({ isActive }) =>`${isActive ? "text-blue-500 block" : "block"}`}
+
+                    to="/unsecured_business_loan"
+                  >
+                    Unsecured Business Loan
+                  </NavLink>
                 </li>
                 <li className="px-4 py-2 hover:bg-pink-50">
-                  <Link className="block" to="/products/secured_business_loan">Secured Business Loan</Link>
+                  <NavLink 
+                  className={({ isActive }) =>`${isActive ? "text-blue-500 block" : "block"}`}
+                  to="/secured_business_loan">
+                    Secured Business Loan
+                  </NavLink>
+                </li>
+                <li className="px-4 py-2 hover:bg-pink-50">
+                  <NavLink 
+                  className={({ isActive }) =>`${isActive ? "text-blue-500 block" : "block"}`}
+                  to="/microfinance_loan">
+                    Microfinance Loan
+                  </NavLink>
                 </li>
               </ul>
             </li>
             <li>
-              <Link to="/contact-us">Contact Us</Link>
+              <NavLink
+              className={({ isActive }) =>`${isActive ? "text-primary" : ""}`}
+              to="/contact">Contact Us</NavLink>
             </li>
           </ul>
 
@@ -148,36 +183,87 @@ const Navbar = () => {
             open ? "opacity-100 visible" : "opacity-0 invisible"
           }`}
         >
-          <ul className="flex flex-col gap-0 text-lg font-medium [&>*]:p-4 [&>*]:w-screen [&>*]:border-b-1 [&>*]:cursor-pointer [&>*]:hover:bg-red-50 [&>*]:transition [&>*]:duration-300 [&>*]:border-gray-200">
+          <ul className="flex flex-col overflow-y-auto pb-[150px] gap-0 text-lg font-medium [&>*]:p-4 [&>*]:w-screen [&>*]:border-b-1 [&>*]:cursor-pointer [&>*]:hover:bg-red-50 [&>*]:transition [&>*]:duration-300 [&>*]:border-gray-200">
             <li onClick={() => setOpen(false)}>
-              <Link className="w-full block block" to="/">
+              <NavLink className="w-full block block" to="/">
                 Home
-              </Link>
+              </NavLink>
             </li>
             <li onClick={() => setOpen(false)}>
-              <Link className="w-full block" to="/about-us">
+              <NavLink className="w-full block" to="/about">
                 About Us
-              </Link>
+              </NavLink>
             </li>
             <li onClick={() => setOpen(false)}>
-              <Link className="w-full block" to="/partners">
+              <NavLink className="w-full block" to="/our-investors-lenders">
                 Partners
-              </Link>
+              </NavLink>
             </li>
             <li onClick={() => setOpen(false)}>
-              <Link className="w-full block" to="/grievance-redressal">
+              <NavLink className="w-full block" to="/grievance-redressal">
                 Grievance Redressal
-              </Link>
+              </NavLink>
             </li>
-            <li onClick={() => setOpen(false)}>
-              <Link className="w-full block" to="/products">
-                Products
-              </Link>
+
+            <li onClick={() => setOpenProducts(!openProducts)}>
+              <div className="w-full flex justify-between items-center">
+                <span>Products</span>
+                <span
+                  className={`transition-transform ${
+                    openProducts ? "rotate-180" : ""
+                  }`}
+                >
+                  ▼
+                </span>
+              </div>
             </li>
+
+            {openProducts && (
+              <ul className="bg-gray-100/30 text-base p-0">
+                <li className="hover:bg-blue-200" onClick={() => setOpen(false)}>
+                  <NavLink
+                    className="block px-8 py-3 border-b border-gray-300"
+                    to="/products"
+                  >
+                    All Products
+                  </NavLink>
+                </li>
+                <li className="hover:bg-blue-200" onClick={() => setOpen(false)}>
+                  <NavLink
+                    className="block px-8 py-3 border-b border-gray-300"
+                    to="/salary_advance_loan"
+                  >
+                    Salary Advance Loan
+                  </NavLink>
+                </li>
+                <li className="hover:bg-blue-200" onClick={() => setOpen(false)}>
+                  <NavLink
+                    className="block px-8 py-3 border-b border-gray-300"
+                    to="/unsecured_business_loan"
+                  >
+                    UnSecured Business Loan
+                  </NavLink>
+                </li>
+                <li className="hover:bg-blue-200" onClick={() => setOpen(false)}>
+                  <NavLink
+                    className="block px-8 py-3 border-b border-gray-300"
+                    to="/secured_business_loan"
+                  >
+                    Secured Bussiness Loan
+                  </NavLink>
+                </li>
+                <li className="hover:bg-blue-200" onClick={() => setOpen(false)}>
+                  <NavLink className="block px-8 py-3" to="/microfinance_loan">
+                    Microfinance Loan
+                  </NavLink>
+                </li>
+              </ul>
+            )}
+
             <li onClick={() => setOpen(false)}>
-              <Link className="w-full block" to="/contact-us">
+              <NavLink className="w-full block" to="/contact">
                 Contact Us
-              </Link>
+              </NavLink>
             </li>
           </ul>
         </div>

@@ -26,6 +26,10 @@ import RefundPolicy from './pages/RefundPolicy'
 import Salary_Ad_Loan from './pages/Salary_Ad_Loan'
 import Unsecured_Bs_Loan from './pages/Unsecured_Bs_Loan'
 import Secured_Bs_Loan from './pages/Secured_Bs_Loan'
+import Micro_Fn_Loan from './pages/Micro_Fn_Loan'
+import TermAggregator from './pages/TermAggregator'
+import PolicyAggregator from './pages/PolicyAggregator'
+import TermCondition from './pages/TermCondition'
 
 
 function App() {
@@ -35,18 +39,22 @@ function App() {
     <>
       <Routes>
         <Route path='/' element={<Home />}/>
-        <Route path='/about-us' element={<About />}/>
-        <Route path='/partners' element={<Partners />}/>
+        <Route path='/about' element={<About />}/>
+        <Route path='/our-investors-lenders' element={<Partners />}/>
         <Route path='/grievance-redressal' element={<GrievanceRedressal />}/>
         <Route path='/products' element={<Products />}/>
-        <Route path='/contact-us' element={<Contact />}/>
+        <Route path='/contact' element={<Contact />}/>
 
         <Route path='/privacy-policy' element={<PrivacyPolicy />}/>
         <Route path='/refund-policy' element={<RefundPolicy />}/>
+        <Route path='/account-aggregator-term' element={<TermAggregator />}/>
+        <Route path='/account-aggregator-policy' element={<PolicyAggregator />}/>
+        <Route path='/terms-condition' element={<TermCondition />}/>
 
-        <Route path='/products/salary_advance_loan' element={<Salary_Ad_Loan />}/>
-        <Route path='/products/secured_business_loan' element={< Secured_Bs_Loan/>}/>
-        <Route path='/products/unsecured_business_loan' element={<Unsecured_Bs_Loan />}/>
+        <Route path='/salary_advance_loan' element={<Salary_Ad_Loan />}/>
+        <Route path='/secured_business_loan' element={< Secured_Bs_Loan/>}/>
+        <Route path='/unsecured_business_loan' element={<Unsecured_Bs_Loan />}/>
+        <Route path='/microfinance_loan' element={<Micro_Fn_Loan />}/>
       </Routes>
     </>
   )
